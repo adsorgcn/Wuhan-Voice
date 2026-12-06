@@ -7,7 +7,7 @@ license: MIT
 compatibility: 纯文本技能，无依赖，任何支持读取 Markdown 的 AI/Agent 均可使用。
 version: "1.0.0"
 metadata:
-  author: adsorgcn
+  author: iLang Inc.
   version: "1.0.0"
   openclaw:
     emoji: "🗣️"
